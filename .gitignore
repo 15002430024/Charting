@@ -1,0 +1,17 @@
+# 数据文件（体积过大，不纳入版本控制）
+*.xlsx
+*.xls
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# 模型输出目录
+MLForecasts/
+
+# 系统文件
+.DS_Store
+Thumbs.db
